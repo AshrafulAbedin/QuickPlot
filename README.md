@@ -2,7 +2,7 @@
 
 A web-based interactive graphing platform. Type a mathematical expression and it renders in real time — 2D curves on a canvas, 3D surfaces in WebGL.
 
-**Course:** SWE 4404 – Software Project Lab II · **Group:** 09
+**Course:** SWE 4404 – Software Project Lab II · **Group:** 9
 
 ---
 
